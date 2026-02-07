@@ -1,0 +1,177 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "MedPrep Pro",
+      "tone": "Professional, Trustworthy, Encouraging, Clinical Precision",
+      "theme": "light",
+      "archetype": "The Clinical Trust (Clean, Organized, Focused)"
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0f172a",
+          "foreground": "#f8fafc",
+          "description": "Deep Slate Blue - Use for primary actions, headers, and strong branding."
+        },
+        "secondary": {
+          "DEFAULT": "#f1f5f9",
+          "foreground": "#0f172a",
+          "description": "Light Slate - Use for backgrounds, secondary buttons, and cards."
+        },
+        "accent": {
+          "DEFAULT": "#0ea5e9",
+          "foreground": "#ffffff",
+          "description": "Sky Blue - Use for progress bars, active states, and highlights."
+        },
+        "success": {
+          "DEFAULT": "#10b981",
+          "foreground": "#ffffff",
+          "description": "Emerald - Use for passing scores, correct answers, and success notifications."
+        },
+        "warning": {
+          "DEFAULT": "#f59e0b",
+          "foreground": "#ffffff",
+          "description": "Amber - Use for alerts or partially correct answers."
+        },
+        "destructive": {
+          "DEFAULT": "#ef4444",
+          "foreground": "#ffffff",
+          "description": "Red - Use for errors, delete actions, or wrong answers."
+        },
+        "background": "#ffffff",
+        "surface": "#f8fafc"
+      },
+      "usage_rules": [
+        "Never use pure black (#000000). Use Slate-950 (#020617) for text.",
+        "Use generous whitespace. Medical interfaces should feel sterile but not empty.",
+        "Interactive elements must have a distinct hover state (darken by 10%).",
+        "Test interfaces must minimize color distractions. Use color only for status (Correct/Incorrect)."
+      ]
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Manrope, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl font-semibold tracking-tight",
+        "h3": "text-2xl font-semibold",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed text-slate-600",
+        "caption": "text-sm text-slate-500"
+      },
+      "rules": [
+        "Headings must use 'Manrope' for a modern, approachable feel.",
+        "Reading test passages must use 'Inter' with 'leading-loose' for maximum readability.",
+        "Use 'text-slate-500' for metadata (dates, durations)."
+      ]
+    },
+    "layout": {
+      "spacing": "Generous. Use p-6 or p-8 for cards. Gap-6 for grids.",
+      "radius": "rounded-lg",
+      "containers": {
+        "dashboard": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+        "reading_test": "max-w-4xl mx-auto",
+        "auth": "max-w-md mx-auto"
+      },
+      "grid_patterns": {
+        "dashboard_bento": "grid grid-cols-1 md:grid-cols-3 gap-6",
+        "test_modules": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm",
+        "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+        "outline": "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
+        "ghost": "hover:bg-accent hover:text-accent-foreground"
+      },
+      "cards": {
+        "default": "bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow duration-200",
+        "interactive": "cursor-pointer hover:border-blue-300 hover:ring-1 hover:ring-blue-300 transition-all"
+      },
+      "inputs": {
+        "default": "h-11 border-slate-200 focus:ring-2 focus:ring-blue-500/20 transition-all"
+      }
+    },
+    "visual_enhancers": {
+      "shadows": "shadow-sm for cards, shadow-lg for dropdowns/modals. Avoid harsh shadows.",
+      "gradients": "Subtle only. Example: bg-gradient-to-br from-slate-50 to-slate-100.",
+      "icons": "Lucide React (already installed). Use stroke-width-1.5 for a clean look."
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": {
+        "url": "https://images.unsplash.com/photo-1615770949303-a4eb0ba7aa2e?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Modern medical building glass facade",
+        "usage": "Landing page hero background with overlay"
+      },
+      "student_doctor": {
+        "url": "https://images.unsplash.com/photo-1560346785-8263f5e55a64?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Male doctor studying on laptop",
+        "usage": "Registration page or 'Why Choose Us' section"
+      },
+      "medical_team": {
+        "url": "https://images.unsplash.com/photo-1646561992931-10b460474bc2?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Professional working at desk",
+        "usage": "Job board header or About section"
+      },
+      "logo_placeholder": "Use a text-based logo with a medical cross icon (Lucide 'Plus' or 'Stethoscope')"
+    },
+    "icons": {
+      "listening": "Headphones",
+      "reading": "BookOpen",
+      "writing": "PenTool",
+      "speaking": "Mic",
+      "jobs": "Briefcase",
+      "admin": "ShieldCheck",
+      "dashboard": "LayoutDashboard",
+      "logout": "LogOut"
+    }
+  },
+  "pages": {
+    "landing": {
+      "sections": ["Hero (Value Prop)", "Features (4 OET Modules)", "Board Reg Info (HCPC/CORU)", "Pricing ($100 Package)", "Footer"],
+      "style": "Clean, marketing-focused, high trust."
+    },
+    "dashboard": {
+      "layout": "Sidebar navigation (collapsible on mobile), Top bar (User profile), Main content area (Bento grid).",
+      "widgets": ["Progress Summary", "Recent Test Results", "Recommended Jobs", "Quick Start Test"]
+    },
+    "test_interface": {
+      "listening": "Audio player sticky top, questions below.",
+      "reading": "Split screen: Text passage on left (scrollable), Questions on right (scrollable).",
+      "writing": "Task prompt on left, Rich Text Editor on right. Word count indicator.",
+      "speaking": "Prompt with audio/text. Audio recorder with visualizer."
+    },
+    "jobs_board": {
+      "layout": "Search/Filter bar top. Job cards list. Detail view modal or slide-over.",
+      "card_content": "Job Title, Hospital/Clinic Name, Location, Salary, Apply Button."
+    },
+    "admin": {
+      "style": "Dense data tables. High contrast for readability. CRUD actions clearly visible."
+    }
+  },
+  "instructions_to_main_agent": [
+    "Implement the 'MedPrep Pro' brand using the defined colors and typography.",
+    "Use Shadcn UI components for all interactive elements (Dialogs, Dropdowns, Forms).",
+    "For the Test Interface, prioritize 'Focus Mode' - remove unnecessary navigation distractions.",
+    "Ensure all forms (Login, Register, Profile) have proper validation and error states.",
+    "Use 'sonner' for all toast notifications (Success, Error, Info).",
+    "Mock the PayPal payment flow for MVP: Clicking 'Buy' should simulate a successful transaction and unlock content.",
+    "Store user progress and test results in the database (or mock data if backend not ready).",
+    "Implement the 4 OET modules with specific UI requirements (Audio player, Split screen reading, etc.).",
+    "Admin dashboard must have a separate layout or distinct header to differentiate from User dashboard.",
+    "Add 'data-testid' to all buttons, inputs, and links for testing."
+  ],
+  "universal_guidelines": [
+    "Do NOT use generic 'blue' links. Use the brand primary color.",
+    "Do NOT use 'Inter' for Headings. Use 'Manrope'.",
+    "Ensure mobile responsiveness for all pages, especially the Job Board and Dashboard.",
+    "Use 'lucide-react' for all icons.",
+    "Maintain a clean, 'clinical' feel - avoid clutter and excessive decorative elements."
+  ]
+}
